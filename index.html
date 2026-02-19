@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>K. Umar Mohiddin — Engineering Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --accent:#5b6cff;
+  --text:#1e293b;
+  --muted:#64748b;
+  --border:rgba(0,0,0,0.06);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{scroll-behavior:smooth;}
+
+body{
+  font-family:'Inter',sans-serif;
+  background: radial-gradient(circle at 20% 20%, #e9edff, #f6f7fb);
+  color:var(--text);
+  line-height:1.6;
+  overflow-x:hidden;
+}
+
+/* GRID BACKGROUND */
+.grid-bg{
+  position:fixed;
+  inset:0;
+  background-image:
+    linear-gradient(to right, rgba(0,0,0,0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0,0,0,0.03) 1px, transparent 1px);
+  background-size:50px 50px;
+  z-index:-1;
+}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  top:18px;
+  left:50%;
+  transform:translateX(-50%);
+  padding:12px 26px;
+  border-radius:50px;
+  display:flex;
+  gap:24px;
+  background:rgba(255,255,255,0.75);
+  backdrop-filter:blur(14px);
+  border:1px solid var(--border);
+  transition:all 0.3s ease;
+  z-index:1000;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+nav.scrolled{
+  padding:8px 20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.06);
+}
+
+nav a{
+  text-decoration:none;
+  font-size:14px;
+  color:var(--text);
+}
+
+/* SECTIONS */
+section{
+  max-width:950px;
+  margin:auto;
+  padding:80px 20px;
+}
+
+.hero{
+  padding-top:160px;
+  text-align:center;
+}
+
+h1{
+  font-family:'Playfair Display',serif;
+  font-size:46px;
+  margin-bottom:12px;
+}
+
+.subtitle{
+  color:var(--muted);
+  max-width:600px;
+  margin:auto;
+}
+
+h2{
+  font-size:24px;
+  margin-bottom:20px;
+}
+
+.card{
+  background:rgba(255,255,255,0.85);
+  border:1px solid var(--border);
+  padding:24px;
+  border-radius:18px;
+  margin-bottom:18px;
+  transition:0.3s ease;
+}
+
+.card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+p{
+  color:var(--muted);
+  margin-bottom:10px;
+  font-size:15px;
+}
+
+ul{
+  color:var(--muted);
+  padding-left:18px;
+}
+
+.center{text-align:center;}
+
+.btn{
+  display:inline-block;
+  margin-top:18px;
+  padding:10px 24px;
+  border-radius:30px;
+  background:var(--accent);
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+  font-size:14px;
+}
+
+.btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 25px rgba(91,108,255,0.3);
+}
+
+/* SCROLL ANIMATION */
+.fade{
+  opacity:0;
+  transform:translateY(40px);
+  transition:all 0.8s ease;
+}
+
+.fade.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+footer{
+  text-align:center;
+  padding:40px 20px;
+  border-top:1px solid var(--border);
+  font-size:13px;
+  color:var(--muted);
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  h1{font-size:30px;}
+  section{padding:60px 18px;}
+  .card{padding:20px;}
+}
+</style>
+</head>
+<body>
+
+<div class="grid-bg"></div>
+
+<nav id="navbar">
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#education">Education</a>
+  <a href="#skills">Skills</a>
+  <a href="#certifications">Certifications</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+  <h1>K. Umar Mohiddin</h1>
+  <p class="subtitle">
+    Electronics and Communication Engineering student passionate about VLSI,
+    embedded systems, and artificial intelligence.
+  </p>
+  <a href="mailto:umarmohiddin81@gmail.com" class="btn">Contact Me</a>
+</section>
+
+<section id="about" class="fade">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      I enjoy building practical systems that combine hardware and software.
+      I focus on solving real-world problems using engineering principles.
+    </p>
+  </div>
+</section>
+
+<section id="projects" class="fade">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>Real-Time Cancer Detection System</h3>
+    <ul>
+      <li>Developed a deep learning model using medical datasets.</li>
+      <li>Applied preprocessing and augmentation techniques.</li>
+      <li>Built a MATLAB GUI for instant prediction results.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Generative AI Using IBM Cloud</h3>
+    <ul>
+      <li>Built AI models using IBM Cloud services.</li>
+      <li>Integrated APIs for text generation.</li>
+      <li>Worked on cloud deployment and workflow automation.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="education" class="fade">
+  <h2>Education</h2>
+
+  <div class="card">
+    <p><strong>B.Tech – Electronics and Communication Engineering</strong><br>
+    Rajeev Gandhi Memorial College of Engineering and Technology<br>
+    Graduating 2026</p>
+  </div>
+
+  <div class="card">
+    <p><strong>Intermediate Education</strong><br>
+    Narayana Junior College | 2022</p>
+  </div>
+
+  <div class="card">
+    <p><strong>SSC</strong><br>
+    Kesava Reddy EM High School | 2020</p>
+  </div>
+</section>
+
+<section id="skills" class="fade">
+  <h2>Skills</h2>
+
+  <div class="card">
+    <p><strong>Programming:</strong> Python, C</p>
+    <p><strong>Tools:</strong> Arduino IDE, Power BI, Microsoft Excel</p>
+    <p><strong>Soft Skills:</strong> Problem-solving, Attention to Detail, Adaptability, Willingness to Learn</p>
+  </div>
+</section>
+
+<section id="certifications" class="fade">
+  <h2>Certifications & Achievements</h2>
+  <div class="card">
+    <ul>
+      <li>AWS Academy – Certified Cloud Practitioner</li>
+      <li>AI in Medical Applications Workshop – Sai Satish</li>
+      <li>Essay Prize Winner – “Connected online, disconnected in real life”</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact" class="fade center">
+  <h2>Connect With Me</h2>
+  <div class="card">
+    <p>Email: umarmohiddin81@gmail.com</p>
+    <p>
+      <a href="https://github.com/umar2026" target="_blank">GitHub</a> |
+      <a href="https://www.linkedin.com/in/umarmohiddin" target="_blank">LinkedIn</a>
+    </p>
+    <a href="mailto:umarmohiddin81@gmail.com" class="btn">Send Email</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 K. Umar Mohiddin | Engineering Portfolio
+</footer>
+
+<script>
+const navbar = document.getElementById("navbar");
+window.addEventListener("scroll",()=>{
+  if(window.scrollY > 50){
+    navbar.classList.add("scrolled");
+  } else {
+    navbar.classList.remove("scrolled");
+  }
+});
+
+const fades = document.querySelectorAll(".fade");
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add("show");
+    }
+  });
+},{threshold:0.2});
+
+fades.forEach(section=>{
+  observer.observe(section);
+});
+</script>
+
+</body>
+</html>
